@@ -1,0 +1,3 @@
+/* Global styles are defined in App.css. This file is intentionally minimal. */
+html { min-width: 320px; }
+#root { min-height: 100vh; }
