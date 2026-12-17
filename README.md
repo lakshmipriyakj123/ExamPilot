@@ -12,7 +12,7 @@
 ![Groq](https://img.shields.io/badge/LLM-Groq-F55036)
 ![ChromaDB](https://img.shields.io/badge/Vector%20DB-ChromaDB-5A4FCF)
 
-[✨ Features](#features) • [🛠️ Tech Stack](#tech-stack) • [🚀 Get Started](#getting-started) • [🔄 Workflow](#workflow) • [💡 Examples](#examples) • [⚙️ Troubleshooting](#issues) • [👥 Contribute](#contributing)
+[💡 The Idea](#idea) • [✨ Features](#features) • [🛠️ Tech Stack](#tech-stack) • [🚀 Get Started](#getting-started) • [🔄 Workflow](#workflow) • [💡 Examples](#examples) • [⚙️ Troubleshooting](#issues) • [👥 Contribute](#contributing)
 
 </div>
 
@@ -21,6 +21,26 @@
 Exam Prep Q&A combines Retrieval-Augmented Generation (RAG), Large Language Models (LLMs), and intelligent question analysis to provide syllabus-based answers, identify frequently repeated questions, generate personalized study plans, and track exam preparation progress.
 
 The application is designed to make exam preparation more organized, efficient, and accessible.
+
+---
+
+<a id="idea"></a>
+
+## 💡 The Idea
+
+Before an exam, study material is often scattered: the syllabus is in one PDF, notes are in several others, and old question papers are somewhere else. Students can spend much of their time working out **what to study** and **where to find it**, instead of actually studying.
+
+General AI chatbots can explain a topic, but on their own they don't know your university's syllabus, your lecture notes, or which questions have appeared in past exams.
+
+Exam Prep Q&A brings these together. You upload your own academic documents, and the assistant uses them to help you answer three questions:
+
+| Your question | How the app helps |
+|---|---|
+| 🎯 **What should I focus on?** | Finds repeated questions and important modules in past papers |
+| 📖 **How do I answer it?** | Gives exam-oriented answers from your materials, with source references |
+| 🗓️ **How do I finish in time?** | Builds a day-wise study plan and turns it into trackable tasks |
+
+<p align="right"><a href="#top">⬆️ Back to top</a></p>
 
 ---
 
